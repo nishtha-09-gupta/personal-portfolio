@@ -27,6 +27,16 @@ const projects = [
       liveLink: "https://nishtha-09-gupta.github.io/html-css-project/",
       codeLink: "https://github.com/nishtha-09-gupta/html-css-project"
     },
+    {
+    id: 4,
+    title: "Housifyy: Real Estate Marketplace",
+    description:
+      "A full-stack MERN real estate marketplace with secure JWT authentication, property listings, seller dashboard, profile management, and MongoDB-backed data persistence.",
+    image: "housifyy.png", 
+    tags: ["MERN", "JWT", "MongoDB", "Express", "Vite", "Tailwind"],
+    liveLink: "https://housifyy-frontend.vercel.app",
+    codeLink: "https://github.com/nishtha-09-gupta/Housifyy",
+  },
     // {
     //     id: 4,
     //     title:"Recipe Finder",
