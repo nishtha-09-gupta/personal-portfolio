@@ -18,17 +18,17 @@ const projects = [
         liveLink: "https://chat-app-client-gules-six.vercel.app/login",
         codeLink: "https://github.com/nishtha-09-gupta/chat-app"
       },
+    // {
+    //   id: 3,
+    //   title: "University Website",
+    //   description: "A fully responsive, multi-page website showcasing a university's essential information and services.",
+    //   image: "edu.png",
+    //   tags: ["HTML", "CSS", "JavaScript"],
+    //   liveLink: "https://nishtha-09-gupta.github.io/html-css-project/",
+    //   codeLink: "https://github.com/nishtha-09-gupta/html-css-project"
+    // },
     {
-      id: 3,
-      title: "University Website",
-      description: "A fully responsive, multi-page website showcasing a university's essential information and services.",
-      image: "edu.png",
-      tags: ["HTML", "CSS", "JavaScript"],
-      liveLink: "https://nishtha-09-gupta.github.io/html-css-project/",
-      codeLink: "https://github.com/nishtha-09-gupta/html-css-project"
-    },
-    {
-    id: 4,
+    id: 3,
     title: "Housifyy: Real Estate Marketplace",
     description:
       "A full-stack MERN real estate marketplace with secure JWT authentication, property listings, seller dashboard, profile management, and MongoDB-backed data persistence.",
