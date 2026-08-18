@@ -18,6 +18,15 @@ const projects = [
         liveLink: "https://chat-app-client-gules-six.vercel.app/login",
         codeLink: "https://github.com/nishtha-09-gupta/chat-app"
       },
+      {
+      id: 3,
+      title: "Kavach AI",
+      description: "An autonomous agentic emergency dispatch system that uses voice and vision AI to assess emergencies, determine severity, and intelligently dispatch the appropriate emergency response unit in real time.",
+      image: "kavach.png",
+      tags: ["React", "Node.js", "Express", "Groq", "Gemini", "SSE"],
+      liveLink: "https://kavach-ai-roan.vercel.app/",
+      codeLink: "https://github.com/nishtha-09-gupta/kavach-ai"
+},
     // {
     //   id: 3,
     //   title: "University Website",
@@ -27,16 +36,16 @@ const projects = [
     //   liveLink: "https://nishtha-09-gupta.github.io/html-css-project/",
     //   codeLink: "https://github.com/nishtha-09-gupta/html-css-project"
     // },
-    {
-    id: 3,
-    title: "Housifyy: Real Estate Marketplace",
-    description:
-      "A full-stack MERN real estate marketplace with secure JWT authentication, property listings, seller dashboard, profile management, and MongoDB-backed data persistence.",
-    image: "housifyy.png", 
-    tags: ["MERN", "JWT", "MongoDB", "Express", "Vite", "Tailwind"],
-    liveLink: "https://housifyy-frontend.vercel.app",
-    codeLink: "https://github.com/nishtha-09-gupta/Housifyy",
-  },
+//     {
+//     id: 3,
+//     title: "Housifyy: Real Estate Marketplace",
+//     description:
+//       "A full-stack MERN real estate marketplace with secure JWT authentication, property listings, seller dashboard, profile management, and MongoDB-backed data persistence.",
+//     image: "housifyy.png", 
+//     tags: ["MERN", "JWT", "MongoDB", "Express", "Vite", "Tailwind"],
+//     liveLink: "https://housifyy-frontend.vercel.app",
+//     codeLink: "https://github.com/nishtha-09-gupta/Housifyy",
+//   },
     // {
     //     id: 4,
     //     title:"Recipe Finder",
