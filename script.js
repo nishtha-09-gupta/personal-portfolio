@@ -158,6 +158,27 @@ document.addEventListener("DOMContentLoaded", () => {
     renderProjects();
     renderTimeline();
 
+    const motionTargets = document.querySelectorAll(
+        ".section-title, .about-text-content, .about-photo-wrapper, .skill-item, .timeline-item, .project-card, .contact-grid > *"
+    );
+
+    if ("IntersectionObserver" in window) {
+        document.body.classList.add("motion-ready");
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            });
+        }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+
+        motionTargets.forEach((element, index) => {
+            element.classList.add("reveal-on-scroll");
+            element.style.setProperty("--reveal-delay", `${(index % 5) * 70}ms`);
+            revealObserver.observe(element);
+        });
+    }
+
     const contactForm = document.getElementById("contactForm");
     if (contactForm) {
         contactForm.addEventListener("submit", (e) => {
