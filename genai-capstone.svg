@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">GenAI Capstone Project</title>
+  <desc id="desc">Generative AI project dashboard illustration</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17153d"/><stop offset="1" stop-color="#552a78"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8d72ff"/><stop offset="1" stop-color="#37d8ca"/></linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg)"/>
+  <circle cx="1040" cy="80" r="260" fill="#956cff" opacity=".13"/>
+  <circle cx="100" cy="560" r="260" fill="#33d3c7" opacity=".1"/>
+  <g transform="translate(150 92)">
+    <rect width="900" height="416" rx="28" fill="#fff"/>
+    <path d="M28 0h844a28 28 0 0 1 28 28v46H0V28A28 28 0 0 1 28 0" fill="#f3f2fa"/>
+    <circle cx="32" cy="37" r="7" fill="#ff827f"/><circle cx="57" cy="37" r="7" fill="#ffce68"/><circle cx="82" cy="37" r="7" fill="#5dcba5"/>
+    <rect x="121" y="26" width="495" height="22" rx="11" fill="#e4e2ef"/>
+    <text x="52" y="126" fill="#242044" font-family="Arial,sans-serif" font-size="28" font-weight="700">GenAI Capstone</text>
+    <text x="52" y="157" fill="#77748f" font-family="Arial,sans-serif" font-size="15">Explore ideas with generative AI</text>
+    <rect x="52" y="190" width="796" height="119" rx="18" fill="#f7f6fb" stroke="#e6e3f0"/>
+    <text x="78" y="226" fill="#77748f" font-family="Arial,sans-serif" font-size="14">YOUR PROMPT</text>
+    <rect x="78" y="248" width="490" height="9" rx="4.5" fill="#c9c6d8"/>
+    <rect x="78" y="268" width="352" height="9" rx="4.5" fill="#dedce8"/>
+    <rect x="690" y="232" width="126" height="44" rx="12" fill="url(#glow)"/>
+    <path d="m716 254 7 7 14-16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="747" y="260" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700">Generate</text>
+    <rect x="52" y="333" width="796" height="48" rx="14" fill="#f0eff8"/>
+    <circle cx="80" cy="357" r="11" fill="url(#glow)"/>
+    <path d="M80 351v12m-6-6h12" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <rect x="108" y="352" width="550" height="9" rx="4.5" fill="#b8b5cc"/>
+  </g>
+</svg>

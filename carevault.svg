@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Carevault</title>
+  <desc id="desc">Carevault healthcare dashboard illustration</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#102d45"/>
+      <stop offset="1" stop-color="#176b77"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".98"/>
+      <stop offset="1" stop-color="#e8f6f5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg)"/>
+  <circle cx="1030" cy="60" r="260" fill="#48c7b2" opacity=".12"/>
+  <circle cx="120" cy="570" r="270" fill="#80d9c6" opacity=".1"/>
+  <g transform="translate(114 115)">
+    <rect width="972" height="370" rx="28" fill="url(#card)"/>
+    <rect width="226" height="370" rx="28" fill="#f1f8f8"/>
+    <path d="M198 0h28v370h-28z" fill="#f1f8f8"/>
+    <g transform="translate(36 35)">
+      <rect width="34" height="34" rx="11" fill="#159b91"/>
+      <path d="M17 7v20M7 17h20" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <text x="46" y="25" fill="#18394b" font-family="Arial,sans-serif" font-size="22" font-weight="700">Carevault</text>
+    </g>
+    <g fill="#6c8791">
+      <rect x="36" y="106" width="142" height="12" rx="6"/>
+      <rect x="36" y="150" width="110" height="12" rx="6" opacity=".65"/>
+      <rect x="36" y="194" width="126" height="12" rx="6" opacity=".65"/>
+      <rect x="36" y="238" width="100" height="12" rx="6" opacity=".65"/>
+    </g>
+    <text x="270" y="77" fill="#18394b" font-family="Arial,sans-serif" font-size="27" font-weight="700">Your care, in one place</text>
+    <text x="270" y="108" fill="#718990" font-family="Arial,sans-serif" font-size="15">A clearer view of your health journey</text>
+    <rect x="270" y="137" width="658" height="96" rx="18" fill="#e2f4f0"/>
+    <circle cx="320" cy="185" r="25" fill="#159b91"/>
+    <path d="M320 172v26M307 185h26" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <text x="365" y="179" fill="#18394b" font-family="Arial,sans-serif" font-size="19" font-weight="700">Care made easier</text>
+    <text x="365" y="204" fill="#718990" font-family="Arial,sans-serif" font-size="14">Keep important health details close at hand.</text>
+    <rect x="270" y="258" width="310" height="76" rx="15" fill="#fff" stroke="#e0ebeb"/>
+    <rect x="600" y="258" width="328" height="76" rx="15" fill="#fff" stroke="#e0ebeb"/>
+    <circle cx="307" cy="296" r="15" fill="#e4f4f1"/>
+    <path d="M301 296h12m-6-6v12" stroke="#159b91" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="338" y="286" width="172" height="9" rx="4.5" fill="#315564" opacity=".8"/>
+    <rect x="338" y="303" width="128" height="7" rx="3.5" fill="#9aafb2"/>
+    <circle cx="638" cy="296" r="15" fill="#e4f4f1"/>
+    <path d="M632 289h12v14h-12zM635 286h6" fill="none" stroke="#159b91" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="669" y="286" width="180" height="9" rx="4.5" fill="#315564" opacity=".8"/>
+    <rect x="669" y="303" width="144" height="7" rx="3.5" fill="#9aafb2"/>
+  </g>
+</svg>

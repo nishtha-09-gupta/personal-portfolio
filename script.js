@@ -1,7 +1,24 @@
 
 const projects = [
     {
+        id: 0,
+        title: "Carevault",
+        description: "A healthcare platform designed to help people keep their care information organized and accessible.",
+        image: "carevault.svg",
+        tags: ["Healthcare", "Care Management", "Web App"],
+        liveLink: "https://carevault-azure.vercel.app/",
+        codeLink: "https://github.com/nishtha-09-gupta/Carevault"
+    },
+    {
         id: 1,
+        title: "Paysphere",
+        description: "A UI/UX hackathon concept for a more accessible way to pay, designed with the needs of visually impaired people in mind.",
+        image: "paysphere.png",
+        tags: ["UI/UX Design", "Accessibility", "Hackathon"],
+        pitchDeckLink: "https://drive.google.com/file/d/14hMDeUpSumOU6gkPF6XW-5CjXuY0qzCb/view?usp=sharing"
+    },
+    {
+        id: 2,
         title: "Freshkart: E-Commerce Store",
         description: "A full-stack, responsive e-commerce platform offering essential groceries, featuring secure payment integration.",
         image: "freshkart.png", 
@@ -10,7 +27,16 @@ const projects = [
         codeLink: "https://github.com/nishtha-09-gupta/Freshkartt-deploy"
     },
     {
-        id: 2,
+        id: 3,
+        title: "Credit Decision Console",
+        description: "An ML-powered lending decision assistant that analyzes borrower profiles, estimates default risk, and recommends a lending action.",
+        image: "credit-decision-console.png",
+        tags: ["Machine Learning", "Credit Risk", "Streamlit"],
+        liveLink: "https://genaicapstonep.streamlit.app/",
+        codeLink: "https://github.com/nishtha-09-gupta/gen_ai_capstone-main"
+    },
+    {
+        id: 4,
         title: "Yapster Chat App",
         description: "A real-time chatting application built with the MERN stack and Socket.io for seamless, instant communication.",
         image: "yapster.png", 
@@ -19,7 +45,7 @@ const projects = [
         codeLink: "https://github.com/nishtha-09-gupta/chat-app"
       },
       {
-      id: 3,
+      id: 5,
       title: "Kavach AI",
       description: "An autonomous agentic emergency dispatch system that uses voice and vision AI to assess emergencies, determine severity, and intelligently dispatch the appropriate emergency response unit in real time.",
       image: "kavach.png",
@@ -75,6 +101,11 @@ function renderProjects() {
     
     projectsGrid.innerHTML = projects.map(project => {
         const tagsHtml = project.tags.map(tag => `<span class="project-tag">${tag}</span>`).join('');
+        const links = [
+            project.liveLink && `<a href="${project.liveLink}" target="_blank" rel="noopener noreferrer" class="link-live"><i class="fas fa-external-link-alt"></i> Live Site</a>`,
+            project.codeLink && `<a href="${project.codeLink}" target="_blank" rel="noopener noreferrer" class="link-code"><i class="fab fa-github"></i> Source Code</a>`,
+            project.pitchDeckLink && `<a href="${project.pitchDeckLink}" target="_blank" rel="noopener noreferrer" class="link-code"><i class="fas fa-file-powerpoint"></i> Pitch Deck</a>`
+        ].filter(Boolean).join('');
 
         return `
             <div class="project-card">
@@ -85,55 +116,7 @@ function renderProjects() {
                     <h3>${project.title}</h3>
                     <p>${project.description}</p>
                     <div class="project-tags">${tagsHtml}</div>
-                    <div class="project-links">
-                        <a href="${project.liveLink}" target="_blank" class="link-live"><i class="fas fa-external-link-alt"></i> Live Site</a>
-                        <a href="${project.codeLink}" target="_blank" class="link-code"><i class="fab fa-github"></i> Source Code</a>
-                    </div>
-                </div>
-            </div>
-        `;
-    }).join('');
-}
-
-function renderTimeline() {
-    const timelineList = document.getElementById("timelineList");
-    if (!timelineList) return;
-    
-
-    timelineList.innerHTML = timelineData.slice().reverse().map(item => {
-        return `
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <h3>${item.title}</h3>
-                    <p>${item.text}</p>
-                    </div>
-            </div>
-        `;
-    }).join('');
-}
-
-
-function renderProjects() {
-    const projectsGrid = document.getElementById("projectsGrid");
-    if (!projectsGrid) return;
-    
-    projectsGrid.innerHTML = projects.map(project => {
-        const tagsHtml = project.tags.map(tag => `<span class="project-tag">${tag}</span>`).join('');
-
-        return `
-            <div class="project-card">
-                <div class="project-image-wrapper">
-                    <img src="./${project.image}" alt="${project.title}" loading="lazy" />
-                </div>
-                <div class="project-info">
-                    <h3>${project.title}</h3>
-                    <p>${project.description}</p>
-                    <div class="project-tags">${tagsHtml}</div>
-                    <div class="project-links">
-                        <a href="${project.liveLink}" target="_blank" class="link-live"><i class="fas fa-external-link-alt"></i> Live Site</a>
-                        <a href="${project.codeLink}" target="_blank" class="link-code"><i class="fab fa-github"></i> Source Code</a>
-                    </div>
+                    <div class="project-links">${links}</div>
                 </div>
             </div>
         `;
