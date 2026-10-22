@@ -85,12 +85,12 @@ const projects = [
 
 
 const timelineData = [
-    
     {  title: "AI/ML Volunteer, GDG", text: "Actively volunteered at Google Developer Group (GDG), engaging in community building and technical activities.", image: "gdg.png" },
     {  title: "Hackathon Champion", title: "Hackathon Champion", text: "Secured 1st place at the Visual Vortex Hackathon organized by GDG.", image: "me.jpeg" },
     { title: "Secretary, AI/ML Club", text: "Appointed as the Secretary of the college's AI/ML Club, organizing workshops and events.", image: "aiml.png" },
     {  title: "Open Source Supercontributor", text: "Recognised as a Supercontributor during Hacktoberfest for significant open-source contributions.", image: "hacktober.png" },
-    { title: "Co-Founder, Nuvi Brainz", text: "Co-founded Nuvi Brainz, an innovative AI-driven startup initiative.", image: "nuvi.png" }
+    { title: "Co-Founder, Nuvi Brainz", text: "Co-founded Nuvi Brainz, an innovative AI-driven startup initiative.", image: "nuvi.png" },
+    { title: "GTM Intern, Camorent", text: "October 2026 – Present", image: "" }
 ];
 
 
