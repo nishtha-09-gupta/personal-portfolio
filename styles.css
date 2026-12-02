@@ -1143,3 +1143,150 @@ body {
     .timeline-item:hover .timeline-content,
     .about-photo-wrapper:hover img { transform: none; }
 }
+
+
+/* About section: editorial type and an open, image-led composition */
+#about {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 88% 35%, rgba(244, 189, 79, .065), transparent 34%),
+        #101827;
+}
+#about .container { position: relative; z-index: 1; }
+.about-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: clamp(38px, 5vw, 68px);
+}
+.about-section-index,
+.about-eyebrow,
+.about-photo-wrapper figcaption {
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+}
+.about-section-index { color: var(--color-primary); margin-bottom: 13px; }
+#about .section-title {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(3.2rem, 7vw, 6.25rem);
+    font-weight: 700;
+    letter-spacing: -.085em;
+    line-height: .95;
+}
+#about .section-title::after { display: none; }
+.about-title-period { color: var(--color-primary); }
+.about-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+    align-items: center;
+    gap: clamp(45px, 8vw, 120px);
+}
+.about-text-content {
+    position: relative;
+    padding: 8px 0 8px clamp(22px, 3vw, 42px);
+    border: 0;
+    border-left: 1px solid rgba(255, 193, 7, .62);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+.about-eyebrow { display: block; color: var(--color-primary); margin-bottom: 22px; }
+.about-lede {
+    margin: 0 0 27px;
+    color: #f6f5f0;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(1.8rem, 3.5vw, 3.15rem);
+    font-weight: 600;
+    letter-spacing: -.075em;
+    line-height: 1.08;
+}
+.about-lede em { color: var(--color-primary); font-style: normal; font-weight: 700; }
+.about-text-content p {
+    max-width: 620px;
+    margin: 0 0 17px;
+    color: #c6cfdb;
+    font-family: "Roboto", sans-serif;
+    font-size: clamp(15px, 1.2vw, 17px);
+    line-height: 1.85;
+}
+.about-text-content p:last-child { margin-bottom: 0; }
+.about-photo-wrapper {
+    position: relative;
+    justify-self: end;
+    width: min(100%, 450px);
+    margin: 0 14px 20px 0;
+    padding: 0;
+    text-align: left;
+}
+.about-photo-wrapper::before {
+    content: "";
+    position: absolute;
+    inset: 16px -14px -16px 16px;
+    border: 1px solid rgba(255, 193, 7, .52);
+    pointer-events: none;
+    transition: transform .45s cubic-bezier(.2,.7,.2,1);
+}
+.about-photo-wrapper img {
+    display: block;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 1.284;
+    object-fit: cover;
+    object-position: center;
+    border: 0;
+    border-radius: 2px 2px 2px 42px;
+    clip-path: polygon(0 0, 100% 0, 100% 91%, 90% 100%, 0 100%);
+    box-shadow: 0 25px 65px rgba(0, 0, 0, .35);
+    transform: none;
+    transition: transform .55s cubic-bezier(.2,.7,.2,1), filter .45s ease;
+    filter: saturate(.82);
+}
+.about-photo-wrapper:hover img { transform: translateY(-5px) scale(1.01); filter: saturate(1); }
+.about-photo-wrapper:hover::before { transform: translate(5px, -5px); }
+.about-photo-wrapper figcaption {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 9px;
+    margin-top: 16px;
+    color: #aab5c4;
+    font-size: 8px;
+}
+.about-photo-wrapper figcaption span { color: var(--color-primary); }
+@media (max-width: 768px) {
+    #about .about-heading { margin-bottom: 34px; }
+    #about .section-title { font-size: clamp(3.1rem, 13vw, 5rem); }
+    #about .about-grid { grid-template-columns: 1fr; gap: 42px; }
+    #about .about-text-content { padding-left: 20px; }
+    #about .about-lede { font-size: clamp(2rem, 8vw, 2.8rem); }
+    #about .about-photo-wrapper { justify-self: center; width: min(100%, 430px); margin: 0 0 14px; }
+    #about .about-photo-wrapper img { height: auto; aspect-ratio: 1.284; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #about .about-photo-wrapper img,
+    #about .about-photo-wrapper::before { transition: none; }
+}
+
+
+/* Numbered project sequence */
+.project-image-wrapper { position: relative; }
+.project-index {
+    position: absolute;
+    z-index: 2;
+    top: 12px;
+    left: 12px;
+    padding: 5px 8px;
+    background: rgba(13, 22, 36, .88);
+    border: 1px solid rgba(255, 255, 255, .18);
+    color: #f2c96f;
+    font: 10px "DM Mono", monospace;
+    letter-spacing: .1em;
+}

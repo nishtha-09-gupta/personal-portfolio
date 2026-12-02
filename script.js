@@ -1,7 +1,7 @@
 
 const projects = [
     {
-        id: 0,
+        id: 1,
         title: "Carevault",
         description: "A healthcare platform designed to help people keep their care information organized and accessible.",
         image: "carevault.svg",
@@ -10,24 +10,25 @@ const projects = [
         codeLink: "https://github.com/nishtha-09-gupta/Carevault"
     },
     {
-        id: 1,
-        title: "Paysphere",
-        description: "A UI/UX hackathon concept for a more accessible way to pay, designed with the needs of visually impaired people in mind.",
-        image: "paysphere.png",
-        tags: ["UI/UX Design", "Accessibility", "Hackathon"],
-        pitchDeckLink: "https://drive.google.com/file/d/14hMDeUpSumOU6gkPF6XW-5CjXuY0qzCb/view?usp=sharing"
-    },
-    {
         id: 2,
         title: "Freshkart: E-Commerce Store",
         description: "A full-stack, responsive e-commerce platform offering essential groceries, featuring secure payment integration.",
-        image: "freshkart.png", 
-        tags: ["MERN", "Tailwind","Stripe","Cloudinary"],
+        image: "freshkart.png",
+        tags: ["MERN", "Tailwind", "Stripe", "Cloudinary"],
         liveLink: "https://freshkartt-deploy-rryp.vercel.app/",
         codeLink: "https://github.com/nishtha-09-gupta/Freshkartt-deploy"
     },
     {
         id: 3,
+        title: "Yapster Chat App",
+        description: "A real-time chatting application built with the MERN stack and Socket.io for seamless, instant communication.",
+        image: "yapster.png",
+        tags: ["MERN", "Socket.io", "Tailwind", "Cloudinary"],
+        liveLink: "https://chat-app-client-gules-six.vercel.app/login",
+        codeLink: "https://github.com/nishtha-09-gupta/chat-app"
+    },
+    {
+        id: 4,
         title: "Credit Decision Console",
         description: "An ML-powered lending decision assistant that analyzes borrower profiles, estimates default risk, and recommends a lending action.",
         image: "credit-decision-console.png",
@@ -36,51 +37,22 @@ const projects = [
         codeLink: "https://github.com/nishtha-09-gupta/gen_ai_capstone-main"
     },
     {
-        id: 4,
-        title: "Yapster Chat App",
-        description: "A real-time chatting application built with the MERN stack and Socket.io for seamless, instant communication.",
-        image: "yapster.png", 
-        tags: ["MERN", "Socket.io","Tailwind","Cloudinary"],
-        liveLink: "https://chat-app-client-gules-six.vercel.app/login",
-        codeLink: "https://github.com/nishtha-09-gupta/chat-app"
-      },
-      {
-      id: 5,
-      title: "Kavach AI",
-      description: "An autonomous agentic emergency dispatch system that uses voice and vision AI to assess emergencies, determine severity, and intelligently dispatch the appropriate emergency response unit in real time.",
-      image: "kavach.png",
-      tags: ["React", "Node.js", "Express", "Groq", "Gemini", "SSE"],
-      liveLink: "https://kavach-ai-roan.vercel.app/",
-      codeLink: "https://github.com/nishtha-09-gupta/kavach-ai"
-},
-    // {
-    //   id: 3,
-    //   title: "University Website",
-    //   description: "A fully responsive, multi-page website showcasing a university's essential information and services.",
-    //   image: "edu.png",
-    //   tags: ["HTML", "CSS", "JavaScript"],
-    //   liveLink: "https://nishtha-09-gupta.github.io/html-css-project/",
-    //   codeLink: "https://github.com/nishtha-09-gupta/html-css-project"
-    // },
-//     {
-//     id: 3,
-//     title: "Housifyy: Real Estate Marketplace",
-//     description:
-//       "A full-stack MERN real estate marketplace with secure JWT authentication, property listings, seller dashboard, profile management, and MongoDB-backed data persistence.",
-//     image: "housifyy.png", 
-//     tags: ["MERN", "JWT", "MongoDB", "Express", "Vite", "Tailwind"],
-//     liveLink: "https://housifyy-frontend.vercel.app",
-//     codeLink: "https://github.com/nishtha-09-gupta/Housifyy",
-//   },
-    // {
-    //     id: 4,
-    //     title:"Recipe Finder",
-    //     description:"A vintage themed recipe finder with smooth UI and live API integration, helping users discover recipes effortlessly.",
-    //     image:"newgrandma.png",
-    //     tags:["HTML","CSS","React"],
-    //     liveLink:"https://nishtha-09-gupta.github.io/grandmas-recipe/",
-    //     codeLink:"https://github.com/nishtha-09-gupta/grandmas-recipe"
-    // }
+        id: 5,
+        title: "Kavach AI",
+        description: "An autonomous agentic emergency dispatch system that uses voice and vision AI to assess emergencies, determine severity, and intelligently dispatch the appropriate emergency response unit in real time.",
+        image: "kavach.png",
+        tags: ["React", "Node.js", "Express", "Groq", "Gemini", "SSE"],
+        liveLink: "https://kavach-ai-roan.vercel.app/",
+        codeLink: "https://github.com/nishtha-09-gupta/kavach-ai"
+    },
+    {
+        id: 6,
+        title: "Paysphere",
+        description: "A UI/UX hackathon concept for a more accessible way to pay, designed with the needs of visually impaired people in mind.",
+        image: "paysphere.png",
+        tags: ["UI/UX Design", "Accessibility", "Hackathon"],
+        pitchDeckLink: "https://drive.google.com/file/d/14hMDeUpSumOU6gkPF6XW-5CjXuY0qzCb/view?usp=sharing"
+    }
 ];
 
 
@@ -110,6 +82,7 @@ function renderProjects() {
         return `
             <div class="project-card">
                 <div class="project-image-wrapper">
+                    <span class="project-index" aria-hidden="true">${String(project.id).padStart(2, "0")}</span>
                     <img src="./${project.image}" alt="${project.title}" loading="lazy" />
                 </div>
                 <div class="project-info">
